@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>AgendaFlex</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="manifest" href="manifest.json">
+
+  <meta name="theme-color" content="#4A90E2">
+
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    <aside class="sidebar">
+
+      <div class="logo">
+
+        <h1>AgendaFlex</h1>
+
+      </div>
+
+      <nav>
+
+        <ul id="navTasks"></ul>
+
+      </nav>
+
+      <button id="installBtn">
+        Instalar App
+      </button>
+
+    </aside>
+
+    <main class="content">
+
+      <section class="task-form">
+
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="Digite uma nova tarefa"
+        >
+
+        <button id="addTaskBtn">
+          Adicionar
+        </button>
+
+      </section>
+
+      <section>
+
+        <ul id="taskList"></ul>
+
+      </section>
+
+    </main>
+
+  </div>
+
+<div class="modal" id="subtaskModal">
+
+  <div class="modal-content">
+
+    <h2>Nova Subtarefa</h2>
+
+    <input
+      type="text"
+      id="modalSubtaskInput"
+      placeholder="Digite a subtarefa"
+    >
+
+    <div class="modal-buttons">
+
+      <button id="saveSubtaskBtn">
+        Salvar
+      </button>
+
+      <button id="cancelSubtaskBtn">
+        Cancelar
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>

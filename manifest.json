@@ -1,0 +1,63 @@
+{
+  "id": "/index.html",
+  
+  "name": "AgendaFlex",
+
+  "short_name": "AgendaFlex",
+
+  "start_url": "./index.html",
+
+  "display": "standalone",
+
+  "background_color": "#F5F7FA",
+
+  "theme_color": "#4A90E2",
+
+  "orientation": "portrait-primary",
+
+  "icons": [
+
+    {
+      "src": "icons/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+
+    {
+      "src": "icons/icon-256.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+
+    {
+      "src": "icons/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+
+  ],
+
+  "screenshots": [
+
+    {
+      "src": "screenshots/desktop.png",
+      "sizes": "1281x721",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+
+    {
+      "src": "screenshots/mobile.png",
+      "sizes": "390x843",
+      "type": "image/png"
+    }
+
+  ]
+}
